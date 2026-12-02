@@ -12,10 +12,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	2
+Release:	3
 Summary:	Trinity bindings for Python
 Group:		Development/Libraries/Python
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 #URL:		http://www.simonzone.com/software/pykdeextensions
 
 License:	GPLv2+
